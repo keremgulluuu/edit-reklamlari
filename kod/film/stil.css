@@ -1,0 +1,12 @@
+@font-face{font-family:PJS;src:url(/varlik/font/pjs-latin.woff2);font-weight:200 800;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2190-21FF,U+2212}
+@font-face{font-family:PJS;src:url(/varlik/font/pjs-ext.woff2);font-weight:200 800;unicode-range:U+0100-0130,U+0132-0151,U+0154-02C5,U+1E00-1EFF,U+20A0-20AB,U+20AD-20CF}
+@font-face{font-family:EL;src:url(/varlik/font/MrDafoe.ttf)}@font-face{font-family:EL2;src:url(/varlik/font/Pacifico.ttf)}
+@font-face{font-family:POP;src:url(/varlik/font/Poppins5.ttf);font-weight:500}@font-face{font-family:POP;src:url(/varlik/font/Poppins6.ttf);font-weight:600}
+@font-face{font-family:INT;src:url(/varlik/font/Inter7.ttf);font-weight:700}@font-face{font-family:CIZ;src:url(/varlik/font/Gochi.ttf)}@font-face{font-family:BANG;src:url(/varlik/font/Bangers.ttf)}@font-face{font-family:PAT;src:url(/varlik/font/Patrick.ttf)}
+*{box-sizing:border-box;margin:0;padding:0}html,body{width:1920px;height:1080px;overflow:hidden;background:#fff}
+body{font-family:PJS,sans-serif;font-weight:600;color:#17121A;-webkit-font-smoothing:antialiased;text-rendering:geometricPrecision;font-kerning:normal}
+#film,.sahne,.tam{position:absolute;left:0;top:0;width:1920px;height:1080px}#film,.sahne,.kes{overflow:hidden}
+.d3{transform-style:preserve-3d}.per{perspective:2600px;perspective-origin:960px 540px}
+.a{position:absolute}.hf,.kl{display:inline-block}.kl{white-space:nowrap}.nw{white-space:nowrap}canvas{display:block}.ik{display:block}.num{font-variant-numeric:tabular-nums}
+@font-face{font-family:SER;src:url(/varlik/font/InstrumentSerif.ttf)}@font-face{font-family:ANT;src:url(/varlik/font/Anton.ttf)}
+body{word-spacing:.085em}.hf{word-spacing:0}

@@ -1,0 +1,9 @@
+numpy
+opencv-python
+websocket-client
+soundfile
+scipy
+librosa
+pillow
+pyyaml
+faster-whisper
